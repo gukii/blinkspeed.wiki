@@ -56,7 +56,7 @@ smartphones show that our approach achieves a precision of 94.4% and a processin
 
 
 
-## DVS ( Dynamic Vision Sensor  )
+### DVS ( Dynamic Vision Sensor  )
 
 high speed, low latency < 1ms
 high dynamic range > 120 dB
