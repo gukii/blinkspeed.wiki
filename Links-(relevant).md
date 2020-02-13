@@ -38,10 +38,12 @@ https://www.learnopencv.com/gaze-tracking/
 ⇒ Pupil labs glasses/camera used in a few open source / research projects
 
 
+### Drowsiness detection tutorial with webcam:
+(May 2017, practical tutorial)
+run on Jetson TX1 with 9 FPS, new version of board more powerful with more RAM.
 
-### Machine Learning Can Now Analyse Drowsiness, Yawns And Blinks To Reduce Accidents:
+https://www.pyimagesearch.com/2017/05/08/drowsiness-detection-opencv/
 
-https://analyticsindiamag.com/machine-learning-can-now-analyse-drowsiness-yawns-and-blinks-to-reduce-accidents/
 
 
 
