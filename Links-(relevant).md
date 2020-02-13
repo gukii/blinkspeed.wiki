@@ -9,6 +9,7 @@ https://gazeworkshop.github.io/
 
 
 ### 130 Herz GPU AI, pupil tracking + GITHUB:
+**(pretty good, use this and try to do a blink-speed add-on, with image buffer and deferred image-speed processing, should speed calculation be too hard)**
 
 https://www.sciencedirect.com/science/article/pii/S0165027019301578
 130 Herz detection of pupil tracking with DeepVOG framework
@@ -16,15 +17,24 @@ https://www.sciencedirect.com/science/article/pii/S0165027019301578
 https://github.com/pydsgz/DeepVOG
 
 
+### GazeML also based on TensorFlow (last commit 5months ago)
+https://github.com/swook/GazeML
+
+https://link.springer.com/article/10.1007/s10278-019-00220-4
+Eye Tracking for Deep Learning Segmentation Using Convolutional Neural Networks (tracing problem areas on CT scans..)
 
 
-### Gaze tracking, general article, good summary, learning sets and code:
+
+
+
+**### Gaze tracking, general article, good summary, learning sets and code:**
+(November 2019, most resources older than 2019)
 https://www.learnopencv.com/gaze-tracking/
 
 
 
 
-⇒ Pupil labs used in a few open source / research projects
+⇒ Pupil labs glasses/camera used in a few open source / research projects
 
 
 
