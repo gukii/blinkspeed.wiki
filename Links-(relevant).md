@@ -3,6 +3,7 @@
 
 
 ### Korea workshop 2019, Gaze Tracking:
+**(hire people from here, 3 organizers are from ETH Zurich, quiet a few Chinese & Korean researchers)**
 https://gazeworkshop.github.io/
 
 
