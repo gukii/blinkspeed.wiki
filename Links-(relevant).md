@@ -56,6 +56,10 @@ Experimental results on commodity
 smartphones show that our approach achieves a precision of 94.4% and a processing rate of 22 frames per second
 
 
+### Eye blink detection with OpenCV, Python, and dlib
+(April 2017, practical tutorial)
+https://www.pyimagesearch.com/2017/04/24/eye-blink-detection-opencv-python-dlib/
+
 
 
 ### DVS ( Dynamic Vision Sensor  )
